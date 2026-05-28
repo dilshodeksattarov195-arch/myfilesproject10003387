@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routersecrypt",
+        "uuid": 15194082,
+        "checksum": "kfbywf"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
